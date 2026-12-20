@@ -1,4 +1,0 @@
-Flask
-feedparser
-beautifulsoup4
-gunicorn
